@@ -1,0 +1,35 @@
+:root { --btn-fg: #fff; --bg: #fff; --bg2: #f7f8fa; --text: #1f2328; --muted: #57606a; --line: #e1e4e8; --blue: #174ea6; --green: #1f7a46; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14171c; --bg2: #1b1f26; --text: #e6e8eb; --muted: #9aa3ad; --line: #2c323b; --blue: #7aa7f5; --green: #4cc38a; --btn-fg: #14171c; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+a { color: var(--blue); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; gap: 20px; height: 56px; }
+.brand { font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; margin-right: auto; }
+header nav a { text-decoration: none; color: var(--muted); margin-left: 16px; font-size: 15px; }
+section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+section:nth-of-type(even) { background: var(--bg2); }
+h1 { font-size: 40px; line-height: 1.2; margin: 0 0 16px; }
+h2 { font-size: 26px; margin: 0 0 20px; }
+h3 { font-size: 17px; margin: 0 0 6px; }
+.hero { text-align: center; padding-top: 64px; }
+.lead { font-size: 18px; color: var(--muted); max-width: 680px; margin: 0 auto 28px; }
+.cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn { background: var(--blue); color: var(--btn-fg); padding: 12px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; }
+.btn.alt { background: transparent; color: var(--blue); border: 1px solid var(--blue); }
+.note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+.shot { width: 100%; height: auto; max-width: 900px; margin: 36px auto 0; display: block; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 18px; background: var(--bg); }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+ol, ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.legal h3 { margin-top: 20px; }
+.legal p, .legal li { color: var(--muted); font-size: 15px; }
+footer { padding: 28px 0; text-align: center; color: var(--muted); font-size: 14px; }
+@media (max-width: 600px) { h1 { font-size: 30px; } header nav a:nth-child(n + 3) { display: none; } }

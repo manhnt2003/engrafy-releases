@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engrafy: ghi chú cho sinh viên kỹ thuật, ôn tập đúng lúc, chạy ngoại tuyến</title>
+  <meta name="description" content="Engrafy là ứng dụng ghi chú desktop có công thức, code, bảng, sơ đồ; dán từ ChatGPT, Claude, Gemini không vỡ định dạng; bôi đen thành thẻ ôn tập. Chạy hoàn toàn ngoại tuyến trên Windows và macOS.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#">Engrafy</a>
+      <nav>
+        <a href="#tinh-nang">Tính năng</a>
+        <a href="#cai-dat">Cài đặt</a>
+        <a href="#dieu-khoan">Điều khoản</a>
+        <a href="#quyen-rieng-tu">Quyền riêng tư</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="tai-ve">
+      <div class="wrap">
+        <h1>Ghi chú một lần, ôn đúng lúc sắp quên</h1>
+        <p class="lead">Engrafy là ứng dụng ghi chú cho sinh viên kỹ thuật. Công thức, code, bảng và sơ đồ nằm chung một ghi chú. Dán từ ChatGPT, Claude, Gemini hay web không vỡ định dạng. Bôi đen một đoạn là có thẻ ôn tập. Mọi thứ chạy trên máy bạn, không cần mạng.</p>
+        <div class="cta">
+          <a id="tai-windows" class="btn" href="https://github.com/manhnt2003/engrafy-releases/releases/latest">Tải cho Windows</a>
+          <a id="tai-mac" class="btn alt" href="https://github.com/manhnt2003/engrafy-releases/releases/latest">Tải cho macOS</a>
+        </div>
+        <p class="note">Windows 10/11 64-bit · macOS 12 trở lên (Intel, Apple Silicon). Ở trang tải, chọn tệp <b>.exe</b> cho Windows; cho macOS chọn <b>.dmg arm64</b> (chip M1 trở lên) hoặc <b>.dmg x64</b> (máy Intel). Bản này chưa ký số, xem <a href="#cai-dat">cách cài</a>.</p>
+        <img class="shot" src="giao-dien.png" width="1280" height="760" alt="Engrafy ở chế độ Split View: Markdown bên trái, bên phải là ghi chú có công thức, khối code và bảng">
+      </div>
+    </section>
+
+    <section id="tinh-nang">
+      <div class="wrap">
+        <h2>Làm được gì</h2>
+        <div class="grid">
+          <div class="card"><h3>Soạn đủ thứ trong một ghi chú</h3><p>Gõ <code>$…$</code> ra công thức, khối code tô màu theo ngôn ngữ, bảng, sơ đồ Mermaid. Muốn viết Markdown thì mở Split View: gõ bên trái, xem bên phải.</p></div>
+          <div class="card"><h3>Dán không vỡ định dạng</h3><p>Dán câu trả lời từ ChatGPT, Claude, Gemini hoặc trang web: công thức, bảng, khối code giữ nguyên. Không ưng thì chọn "Chữ thô" hoặc Ctrl+Z.</p></div>
+          <div class="card"><h3>Bôi đen thành thẻ ôn tập</h3><p>Tạo thẻ hỏi – đáp, ghi chú nhỏ hoặc ô đục lỗ từ đoạn đang chọn. Lịch ôn tính theo thuật toán SM-2, thẻ nào đến hạn mới hiện.</p></div>
+          <div class="card"><h3>Nhắc ôn tự động</h3><p>Engrafy nằm ở khay hệ thống và nhắc ôn 1 đến 3 lần mỗi ngày. Bạn không phải nhớ mở app.</p></div>
+          <div class="card"><h3>Tìm nhanh, sắp xếp gọn</h3><p>Thư mục, tag và tìm kiếm tức thì bằng Ctrl+K. Mở PDF bên cạnh ghi chú, bôi đen chữ trong PDF để chép sang.</p></div>
+          <div class="card"><h3>Nói thay gõ</h3><p>Nhập bằng giọng nói tiếng Việt, nhận dạng ngay trên máy. Âm thanh không gửi đi đâu. Mô hình tải một lần khi bạn bật tính năng này.</p></div>
+        </div>
+        <p class="note">Dữ liệu là của bạn: xuất Markdown hoặc PDF bất cứ lúc nào, sao lưu thành một tệp zip, thùng rác giữ 30 ngày.</p>
+      </div>
+    </section>
+
+    <section id="cai-dat">
+      <div class="wrap">
+        <h2>Cài đặt và vượt cảnh báo chưa ký</h2>
+        <p>Engrafy chưa có chữ ký số của nhà phát hành, nên lần đầu cài Windows và macOS sẽ cảnh báo. Đây là cảnh báo chung cho mọi phần mềm chưa ký. Chỉ tải qua các nút ở đầu trang này: chúng trỏ thẳng tới trang phát hành chính thức.</p>
+        <div class="cols">
+          <div>
+            <h3>Windows</h3>
+            <ol>
+              <li>Chạy tệp <code>Engrafy-Setup-….exe</code> vừa tải.</li>
+              <li>Hộp "Windows đã bảo vệ PC của bạn" (Windows protected your PC) hiện ra: bấm <b>Thông tin thêm</b> (More info).</li>
+              <li>Bấm <b>Vẫn chạy</b> (Run anyway), rồi làm theo trình cài đặt.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>macOS</h3>
+            <ol>
+              <li>Mở tệp <code>.dmg</code>, kéo Engrafy vào thư mục Applications rồi mở thử một lần. Máy sẽ báo không mở được.</li>
+              <li>Vào Cài đặt hệ thống (System Settings) › Quyền riêng tư và Bảo mật (Privacy &amp; Security), kéo xuống mục Bảo mật, bấm <b>Vẫn mở</b> (Open Anyway) cạnh tên Engrafy, nhập mật khẩu máy.</li>
+              <li>macOS 14 trở về trước có cách nhanh hơn: bấm chuột phải vào Engrafy, chọn Mở (Open).</li>
+            </ol>
+          </div>
+        </div>
+        <p><b>Cập nhật:</b> trên Windows, Engrafy kiểm tra bản mới khi mở và mỗi 6 giờ, tải ngầm rồi hỏi bạn khi nào khởi động lại. Trên macOS, khi có bản mới app báo và mở trang tải để bạn cài đè.</p>
+      </div>
+    </section>
+
+    <section id="dieu-khoan" class="legal">
+      <div class="wrap">
+        <h2>Điều khoản sử dụng</h2>
+        <p>Cập nhật lần cuối: 04/12/2026.</p>
+        <h3>Phần mềm</h3>
+        <p>Engrafy do Nguyễn Tiến Mạnh phát triển trong khuôn khổ đồ án tốt nghiệp tại Đại học Bách khoa Hà Nội. Bản hiện tại là bản thử nghiệm, cung cấp nguyên trạng, không kèm bảo đảm nào về việc phù hợp cho một mục đích cụ thể.</p>
+        <h3>Quyền của bạn</h3>
+        <ul>
+          <li>Bạn được cài và dùng Engrafy trên máy của mình cho việc học và công việc cá nhân.</li>
+          <li>Nội dung bạn viết thuộc về bạn. Engrafy không đọc, không thu thập và không sở hữu nội dung đó.</li>
+        </ul>
+        <h3>Điều bạn không nên làm</h3>
+        <ul>
+          <li>Không bán lại hoặc phân phối lại bộ cài dưới tên khác.</li>
+          <li>Không dùng Engrafy để vi phạm pháp luật hoặc quyền của người khác.</li>
+        </ul>
+        <h3>Trách nhiệm</h3>
+        <p>Dữ liệu nằm trên máy bạn, vì vậy hãy dùng "Sao lưu ngay" trong Cài đặt đều đặn. Trong phạm vi pháp luật cho phép, tác giả không chịu trách nhiệm về thiệt hại gián tiếp hay mất dữ liệu phát sinh từ việc dùng phần mềm.</p>
+        <h3>Phần mềm bên thứ ba</h3>
+        <p>Engrafy dùng các thư viện mã nguồn mở như Electron, Tiptap, KaTeX, Mermaid, pdf.js, SQLite và whisper.cpp. Mỗi thư viện theo giấy phép riêng của nó.</p>
+        <h3>Thay đổi</h3>
+        <p>Khi điều khoản đổi, bản mới được đăng ở trang này kèm ngày cập nhật. Tiếp tục dùng sau đó nghĩa là bạn đồng ý với bản mới. Cần liên hệ: mở mục Issues của kho <a href="https://github.com/manhnt2003/engrafy-releases">manhnt2003/engrafy-releases</a> trên GitHub.</p>
+      </div>
+    </section>
+
+    <section id="quyen-rieng-tu" class="legal">
+      <div class="wrap">
+        <h2>Chính sách quyền riêng tư</h2>
+        <p>Cập nhật lần cuối: 04/12/2026.</p>
+        <h3>Dữ liệu ở lại trên máy bạn</h3>
+        <p>Ghi chú, ảnh, tệp đính kèm, lịch ôn và âm thanh giọng nói đều lưu trong thư mục dữ liệu trên máy bạn. Engrafy không gửi chúng ra mạng, không có telemetry, không quảng cáo, không phân tích hành vi.</p>
+        <h3>Khi nào Engrafy có kết nối mạng</h3>
+        <ul>
+          <li><b>Kiểm tra bản mới:</b> hỏi GitHub bản phát hành mới nhất. Như mọi lần truy cập web, GitHub thấy địa chỉ IP của bạn; Engrafy không gửi thêm thông tin nào về bạn hay nội dung của bạn.</li>
+          <li><b>Mô hình giọng nói:</b> tải một lần từ Hugging Face khi bạn bật nhập bằng giọng nói. Sau đó nhận dạng chạy hoàn toàn trên máy.</li>
+          <li><b>Ảnh khi dán từ web:</b> nếu nội dung dán có ảnh, Engrafy tải ảnh từ địa chỉ có trong nội dung đó để lưu vào ghi chú.</li>
+          <li><b>Báo lỗi:</b> chỉ gửi khi bạn tự bấm "Báo lỗi". Nội dung gồm mô tả bạn viết, phiên bản, hệ điều hành và, nếu bạn chọn, nhật ký 3 ngày gần nhất. Nhật ký không chứa nội dung ghi chú.</li>
+        </ul>
+        <h3>Nhật ký trên máy</h3>
+        <p>Engrafy ghi nhật ký lỗi ngay trên máy để dễ gỡ lỗi. Nhật ký không ghi nội dung ghi chú.</p>
+        <h3>Xóa dữ liệu</h3>
+        <p>Gỡ Engrafy rồi xóa thư mục dữ liệu (xem ở Cài đặt › Dữ liệu) là toàn bộ dữ liệu biến mất khỏi máy.</p>
+        <h3>Trang web này</h3>
+        <p>Trang này không dùng cookie hay công cụ theo dõi. Nhà cung cấp lưu trữ trang có thể ghi nhật ký truy cập tiêu chuẩn của máy chủ.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Engrafy · Đồ án tốt nghiệp HUST · Nguyễn Tiến Mạnh</div>
+  </footer>
+</body>
+</html>
